@@ -146,8 +146,6 @@ nytimes.com##[id^="story-ad-"]
 ||nytimes.com/vi-assets/static-assets/chunks/WelcomeAd-*.js
 ||nytimes.com/statsig/config^
 ||nyt.com/*/master.m3u8
-@@||nyt.com^$jsinject
-@@||nytimes.com^$jsinject
 outlook.live.com##.GssDD:has(img[src="https://res.public.onecdn.static.microsoft/assets/ads/adbarmetrochoice.svg"])
 pgatour.com##tbody.css-0 > tr.no-print.css-0
 reddit.com##shreddit-feed > article > shreddit-post[app-slug]
