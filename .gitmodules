@@ -1,3 +1,4 @@
 [submodule "aerial-wallpaper"]
 	path = aerial-wallpaper
 	url = https://github.com/BiAksoy/aerial-dynamic-wallpaper.git
+	branch = main
