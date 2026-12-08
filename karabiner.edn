@@ -86,10 +86,10 @@
                 [:!Fdelete_or_backspace :delete_forward [:mac]]
 
             ;; Function Keys            
-                [:f1 :!SOdisplay_brightness_decrement [:!rdp :mac]]
-                [:f2 :!SOdisplay_brightness_increment [:!windows :mac]]
-                [:!SOf1 :display_brightness_decrement [:!rdp :mac]]
-                [:!SOf2 :display_brightness_increment [:!windows :mac]]
+                [:f1 :display_brightness_decrement [:!rdp :mac]]
+                [:f2 :display_brightness_increment [:!windows :mac]]
+                ;; [:!SOf1 :display_brightness_decrement [:!rdp :mac]]
+                ;; [:!SOf2 :display_brightness_increment [:!windows :mac]]
                 [:f3 :mission_control [:!rdp :mac]]
                 [:f4 :f4 [:excel :mac]]
                 [:f4 :!Cspacebar [:!rdp :mac]]
