@@ -1,0 +1,106 @@
+tap "gcenx/wine"
+tap "hashicorp/tap"
+tap "yqrashawn/goku"
+# General-purpose data compression with high compression ratio
+brew "xz"
+# Zstandard is a real-time compression algorithm
+brew "zstd"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.15"
+# GNU debugger for arm-none-eabi cross development
+brew "arm-none-eabi-gdb"
+# Open-source, cross-platform JavaScript runtime environment
+brew "node"
+# Claude Code Commands Manager
+brew "claude-cmd"
+# Cross-platform make
+brew "cmake"
+# Get a file from an HTTP, HTTPS or FTP server
+brew "curl"
+# GNU compiler collection
+brew "gcc@14"
+# GitHub command-line tool
+brew "gh"
+# Small Clojure interpreter, linter and formatter
+brew "joker"
+# Lightweight and flexible command-line JSON processor
+brew "jq"
+# Library for manipulating PNG images
+brew "libpng"
+# Small build system for use with gyp or CMake
+brew "ninja"
+# Fast and user friendly build system
+brew "meson"
+# Deep clean and optimize your Mac
+brew "mole"
+# 7-Zip (high compression file archiver) implementation
+brew "p7zip"
+# Execute binaries from Python packages in isolated environments
+brew "pipx"
+# Package compiler and linker metadata toolkit
+brew "pkgconf"
+# Fast, disk space efficient package manager
+brew "pnpm"
+# Interpreted, interactive, object-oriented programming language
+brew "python@3.14"
+# Rednex GameBoy Development System
+brew "rgbds"
+# Safe, concurrent, practical language
+brew "rust"
+# Rust toolchain installer
+brew "rustup"
+# 7-Zip is a file archiver with a high compression ratio
+brew "sevenzip"
+# Execute commands when watched files change
+brew "watchexec"
+# Generate WireGuard profile from Cloudflare Warp account
+brew "wgcf"
+# Internet file retriever
+brew "wget"
+# Automatic workarounds for problems in Wine
+brew "winetricks"
+# Tools for the WireGuard secure network tunnel
+brew "wireguard-tools"
+# JavaScript package manager
+brew "yarn"
+# General-purpose lossless data-compression library
+brew "zlib"
+# Free app that makes your Internet safer
+cask "cloudflare-warp"
+# Pre-built GNU bare-metal toolchain for 32-bit Arm processors
+cask "gcc-arm-embedded"
+# Game Boy and Game Boy Color emulator
+cask "gearboy"
+# Game Boy Advance emulator
+cask "mgba-app"
+# Get up and running with large language models locally
+cask "ollama-app"
+# Move and resize windows using keyboard shortcuts or snap areas
+cask "rectangle"
+# Open-source code editor
+cask "visual-studio-code"
+vscode "adguard.adblock"
+vscode "anthropic.claude-code"
+vscode "cake-build.cake-vscode"
+vscode "dan-c-underwood.arm"
+vscode "esbenp.prettier-vscode"
+vscode "github.vscode-github-actions"
+vscode "llvm-vs-code-extensions.lldb-dap"
+vscode "ms-dotnettools.csdevkit"
+vscode "ms-dotnettools.csharp"
+vscode "ms-dotnettools.vscode-dotnet-runtime"
+vscode "ms-python.debugpy"
+vscode "ms-python.python"
+vscode "ms-python.vscode-pylance"
+vscode "ms-python.vscode-python-envs"
+vscode "ms-vscode-remote.remote-containers"
+vscode "ms-vscode-remote.remote-wsl"
+vscode "ms-vscode.cmake-tools"
+vscode "ms-vscode.cpptools"
+vscode "ms-vscode.cpptools-extension-pack"
+vscode "ms-vscode.cpptools-themes"
+vscode "ms-vscode.hexeditor"
+vscode "ms-vscode.makefile-tools"
+vscode "ms-vscode.powershell"
+vscode "ollama.ollama"
+vscode "swiftlang.swift-vscode"
