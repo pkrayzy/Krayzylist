@@ -38,7 +38,6 @@
         'YahooSans VF',
         'YahooSans',
         'YTSans',
-        'YouTube Marquee',
         'YouTube Sans'
     ];
     
