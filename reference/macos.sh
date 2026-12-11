@@ -36,8 +36,16 @@ defaults write -g com.apple.trackpad.scaling -float 1.5 2>/dev/null || true
 # Tap to click
 defaults write com.apple.AppleMultitouchTrackpad Clicking -bool true 2>/dev/null || true
 
+# App Expose: swipe down with three fingers
+defaults write com.apple.AppleMultitouchTrackpad TrackpadThreeFingerVertSwipeGesture -int 2 2>/dev/null || true
+defaults write com.apple.driver.AppleBluetoothMultitouch.trackpad TrackpadThreeFingerVertSwipeGesture -int 2 2>/dev/null || true
+
 # Window animation speed (5.0 = fast).
 defaults write com.apple.WindowManager AnimationSpeed -float 5.0 2>/dev/null || true
+
+# Wake for network access: always (Wake On Magic Packet).
+# Controlled via pmset, not defaults write; applies to both AC and battery (-a).
+pmset -a womp 1 2>/dev/null || true
 
 # Turn off auto-rearrange Spaces based on most recent use in Mission Control.
 defaults write com.apple.dock mru-spaces -bool false 2>/dev/null || true
