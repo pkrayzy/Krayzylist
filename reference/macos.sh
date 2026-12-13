@@ -13,6 +13,10 @@ defaults write com.apple.dock show-margin -bool true 2>/dev/null || true
 # Dock autohide: remove delay, speed up animation
 defaults write com.apple.dock autohide-delay -float 0 2>/dev/null || true
 defaults write com.apple.dock autohide-time-modifier -float 0.75 2>/dev/null || true
+
+# Dock minimize effect: suck
+defaults write com.apple.dock mineffect -string suck 2>/dev/null || true
+
 killall Dock 2>/dev/null || true
 
 # Globe key does nothing (fn / globe on Magic Keyboard)
