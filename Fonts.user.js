@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         System Font Replacer
 // @namespace    http://tampermonkey.net/
-// @version      0.4.0
+// @version      0.4.1
 // @description  Replaces target fonts with system fonts using the @font-face redirection hack
 // @updateURL    https://raw.githubusercontent.com/pkrayzy/Krayzylist/main/Fonts.user.js
 // @match        *://*.google.com/*
@@ -29,20 +29,20 @@
         'Noto Sans',
         'Open Sans',
         'Proxima Nova',
-        'Roboto',
         'sans',
         'Segoe UI',
         'Syne',
         'VCNudge',
         'Yahoo Sans',
         'YahooSans VF',
-        'YahooSans',
-        'YTSans',
-        'YouTube Sans'
+        'YahooSans'
     ];
 
     const sansFonts = [
-        'YouTube Marquee'
+        'Roboto',
+        'YouTube Marquee',
+        'YTSans',
+        'YouTube Sans'
     ];
 
     const system = "local('System-ui'),local('-apple-system'),local('sans-serif')";
