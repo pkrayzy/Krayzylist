@@ -12,6 +12,7 @@ OpenSans-*00*$font
 ||fonts.gstatic.com/s/googlesansflex/$font
 ||fonts.gstatic.com/s/roboto/$font
 ||fonts.gstatic.com/s/youtubesans/$font
+||fonts.gstatic.com/s/youtubemarquee/$font
 ! ||fonts.gstatic.com/s/googlesans/v29/$font
 ! ||fonts.gstatic.com/s/googlesans/v62/$font
 ! ||fonts.gstatic.com/s/roboto/v18/$font
@@ -158,6 +159,7 @@ semafor.com##div[class^="styles_floatingBanner"]
 soundguys.com##div[data-ad-type],.e_gd.e_f
 techcrunch.com,nbcsports.com##.DCDOr
 thekitchentoday.com##.inline-subscribe
+theverge.com##main#content > div > div[class^="o1ls"]:has([data-concert="tablet_leaderboard"])
 thurrott.com##div[data-concert],[data-thurrott-section="inline-form"]
 tunein.com##[class^="bottom-banner-module_"]
 tunein.com##[class^="upsell-module_"]
