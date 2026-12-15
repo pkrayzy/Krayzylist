@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         System Font Replacer
 // @namespace    http://tampermonkey.net/
-// @version      0.3.9.3
+// @version      0.4.0
 // @description  Replaces target fonts with system fonts using the @font-face redirection hack
 // @updateURL    https://raw.githubusercontent.com/pkrayzy/Krayzylist/main/Fonts.user.js
 // @match        *://*.google.com/*
@@ -18,7 +18,7 @@
 (function() {
     'use strict';
 
-    const targetFonts = [
+    const systemFonts = [
         'app-sans',
         'Costco Sans',
         'Costco Sans Web',
@@ -38,19 +38,25 @@
         'YahooSans VF',
         'YahooSans',
         'YTSans',
-        'YouTube Marquee',
         'YouTube Sans'
     ];
-    
-    const src = "local('System-ui'),local('-apple-system'),local('sans-serif')";
-    
+
+    const sansFonts = [
+        'YouTube Marquee'
+    ];
+
+    const system = "local('System-ui'),local('-apple-system'),local('sans-serif')";
+    const sans = "local('sans-serif')";
+
     // Optimization: Use a loop to build the string to avoid intermediate array allocation
     let css = '';
-    for (let i = 0; i < targetFonts.length; i++) {
-        const f = targetFonts[i];
-        const fsrc = f === 'YouTube Marquee' ? "local('sans-serif')" : src;
-        css += `@font-face{font-family:'${f}';src:${fsrc};font-weight:400 800;font-style:normal}` +
-               `@font-face{font-family:'${f}';src:${fsrc};font-weight:400 800;font-style:italic}`;
+    for (const f of systemFonts) {
+        css += `@font-face{font-family:'${f}';src:${system};font-weight:400 800;font-style:normal}` +
+               `@font-face{font-family:'${f}';src:${system};font-weight:400 800;font-style:italic}`;
+    }
+    for (const f of sansFonts) {
+        css += `@font-face{font-family:'${f}';src:${sans};font-weight:400 800;font-style:normal}` +
+               `@font-face{font-family:'${f}';src:${sans};font-weight:400 800;font-style:italic}`;
     }
 
     if (typeof GM_addStyle !== 'undefined') {
