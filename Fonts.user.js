@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         System Font Replacer
 // @namespace    http://tampermonkey.net/
-// @version      0.4.4
+// @version      0.4.5
 // @description  Replaces target fonts with system fonts using the @font-face redirection hack
 // @updateURL    https://raw.githubusercontent.com/pkrayzy/Krayzylist/main/Fonts.user.js
 // @match        *://*.google.com/*
@@ -42,11 +42,12 @@
 
     const sansFonts = [
         'Roboto',
+        'Roboto Condensesd',
         'YouTube Marquee'
     ];
 
-    const system = "local('SF Pro Display'),local('-apple-system'),local('sans-serif')";
-    const sans = "local('SF Pro Display'),local('-apple-system'),local('sans-serif')";
+    const system = "local('-apple-system')";
+    const sans = "local('sans-serif')";
 
     // Optimization: Use a loop to build the string to avoid intermediate array allocation
     let css = '';
