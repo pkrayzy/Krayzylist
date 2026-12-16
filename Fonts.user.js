@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         System Font Replacer
 // @namespace    http://tampermonkey.net/
-// @version      0.4.2
+// @version      0.4.4
 // @description  Replaces target fonts with system fonts using the @font-face redirection hack
 // @updateURL    https://raw.githubusercontent.com/pkrayzy/Krayzylist/main/Fonts.user.js
 // @match        *://*.google.com/*
@@ -45,8 +45,8 @@
         'YouTube Marquee'
     ];
 
-    const system = "local('System-ui'),local('-apple-system'),local('sans-serif')";
-    const sans = "local('sans-serif')";
+    const system = "local('SF Pro Display'),local('-apple-system'),local('sans-serif')";
+    const sans = "local('SF Pro Text')";
 
     // Optimization: Use a loop to build the string to avoid intermediate array allocation
     let css = '';
