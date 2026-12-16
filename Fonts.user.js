@@ -32,6 +32,7 @@
         'Roboto',
         'Roboto Condensesd',
         'sans',
+        'sans-serif',
         'Segoe UI',
         'Syne',
         'VCNudge',
