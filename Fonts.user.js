@@ -46,7 +46,7 @@
     ];
 
     const system = "local('SF Pro Display'),local('-apple-system'),local('sans-serif')";
-    const sans = "local('SF Pro Text')";
+    const sans = "local('SF Pro Display'),local('-apple-system'),local('sans-serif')";
 
     // Optimization: Use a loop to build the string to avoid intermediate array allocation
     let css = '';
