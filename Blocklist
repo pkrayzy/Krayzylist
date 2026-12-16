@@ -11,8 +11,8 @@ OpenSans-*00*$font
 ||fonts.gstatic.com/s/googlesans/$font
 ||fonts.gstatic.com/s/googlesansflex/$font
 ||fonts.gstatic.com/s/roboto/$font
-||fonts.gstatic.com/s/youtubesans/$font
-||fonts.gstatic.com/s/youtubemarquee/$font
+! ||fonts.gstatic.com/s/youtubesans/$font
+! ||fonts.gstatic.com/s/youtubemarquee/$font
 ! ||fonts.gstatic.com/s/googlesans/v29/$font
 ! ||fonts.gstatic.com/s/googlesans/v62/$font
 ! ||fonts.gstatic.com/s/roboto/v18/$font
