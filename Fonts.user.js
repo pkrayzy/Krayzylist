@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         System Font Replacer
 // @namespace    http://tampermonkey.net/
-// @version      0.4.8
+// @version      0.4.9
 // @description  Replaces target fonts with system fonts using the @font-face redirection hack
 // @updateURL    https://raw.githubusercontent.com/pkrayzy/Krayzylist/main/Fonts.user.js
 // @match        *://*.google.com/*
@@ -40,17 +40,25 @@
         'YahooSans VF',
         'YahooSans',
         'YTSans',
-        'YouTube Marquee',
         'YouTube Sans'
     ];
 
-    const system = "local('-apple-system'), local('sans-serif')";
+    const sansFonts = [
+        'YouTube Marquee'
+    ];
+
+    const system = "local('-apple-system')";
+    const sans = "local('sans-serif')";
 
     // Optimization: Use a loop to build the string to avoid intermediate array allocation
     let css = '';
     for (const f of systemFonts) {
         css += `@font-face{font-family:'${f}';src:${system};font-weight:400 800;font-style:normal}` +
                `@font-face{font-family:'${f}';src:${system};font-weight:400 800;font-style:italic}`;
+    }
+    for (const f of sansFonts) {
+        css += `@font-face{font-family:'${f}';src:${sans};font-weight:400 800;font-style:normal}` +
+               `@font-face{font-family:'${f}';src:${sans};font-weight:400 800;font-style:italic}`;
     }
 
     if (typeof GM_addStyle !== 'undefined') {
