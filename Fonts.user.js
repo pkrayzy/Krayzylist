@@ -40,25 +40,17 @@
         'YahooSans VF',
         'YahooSans',
         'YTSans',
+        'YouTube Marquee',
         'YouTube Sans'
     ];
 
-    const sansFonts = [
-        'YouTube Marquee'
-    ];
-
     const system = "local('-apple-system')";
-    const sans = "local('sans-serif')";
 
     // Optimization: Use a loop to build the string to avoid intermediate array allocation
     let css = '';
     for (const f of systemFonts) {
         css += `@font-face{font-family:'${f}';src:${system};font-weight:400 800;font-style:normal}` +
                `@font-face{font-family:'${f}';src:${system};font-weight:400 800;font-style:italic}`;
-    }
-    for (const f of sansFonts) {
-        css += `@font-face{font-family:'${f}';src:${sans};font-weight:400 800;font-style:normal}` +
-               `@font-face{font-family:'${f}';src:${sans};font-weight:400 800;font-style:italic}`;
     }
 
     if (typeof GM_addStyle !== 'undefined') {
